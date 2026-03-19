@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Tus tareas</title>
+  <link rel="stylesheet" href="exa.css">
+</head>
+<body>
+
+<div class="contenedor">
+
+  <div class="panelcrud">
+    <h2>Administrador de tareas</h2>
+    <input id="tareas" placeholder="Nueva tarea">
+    <br><br>
+    <button onclick="Agregartareas()">Agregar</button>
+     <br><br>
+    <button onclick="Limpiartodo()">Limpiar todo</button>
+     <br><br>
+    <button onclick="Eliminartareas()">Eliminar</button>
+    <br><br>
+    <button onclick="Marcarcompletada()">Completar</button>
+  </div>
+
+  <div class="listaa">
+    <h2>Lista de tareas</h2>
+    <ul id="lista"></ul>
+  </div>
+
+</div>
+
+<script src="exa.js"></script>
+
+</body>
+</html>
